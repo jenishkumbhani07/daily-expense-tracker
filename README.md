@@ -51,3 +51,5 @@ No installation or build step is required.
 
 ## Author
 - **Jenish Kumbhani** — [GitHub](https://github.com/jenishkumbhani07)
+
+<!-- minor update 1 -->
